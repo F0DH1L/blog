@@ -2,7 +2,7 @@
 date = '2026-07-05T22:47:59+01:00'
 draft = false
 title = 'Attacking LLMs Using Indirect Prompt Injection'
-tags= ["security", "llm", "prompt-injection", "ai-security", "python"]
+tags= ["llm-security", "ai-security", "indirect-prompt-injection"]
 +++
 
 I recently started learning more about LLM security, and one of the first techniques you come across is **prompt injection**, where a user crafts a malicious input to override the model's instructions. Everyone knows about this one.
