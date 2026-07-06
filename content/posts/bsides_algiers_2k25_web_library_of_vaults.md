@@ -94,7 +94,7 @@ def make_app():
     return tornado.web.Application([
         (r"/()", tornado.web.StaticFileHandler, {"path": "static", "default_filename": "index.html"}),
         (r"/books", BooksHandler),
-        (r"/login", LoginHandler),  
+        (r"/login", LoginHandler), 
         (r"/register", RegisterHandler),
         (r"/logout", LogoutHandler),
         (r"/search", SearchHandler),
@@ -103,7 +103,7 @@ def make_app():
         (r"/api/books", ApiBooksHandler),
         (r"/panel", PanelHandler),
         (r"/static/(.*)", tornado.web.StaticFileHandler, {"path": "static"}),
-        (r"^(?!/static/).*", NotFoundHandler),  
+        (r"^(?!/static/).*", NotFoundHandler), 
     ], cookie_secret=urandom(20), autoescape=None, template_path="templates", login_url="/login")
 ```
 

@@ -120,7 +120,7 @@ def waf(input):
     pattern = re.compile(
         r'(?:\b[a-zA-Z_]\w*[\s\/\\]*\()|'  # Function calls with parentheses
         r'(?:<\s*[a-zA-Z]+(?:\s|>))|'      # HTML opening tags
-        r'(?:<[^>]*\s[^>]*>)',             # HTML tags with attributes
+        r'(?:<[^>]*\s[^>]*>)',            # HTML tags with attributes
         re.I
     )
     return pattern.search(input)
@@ -355,7 +355,7 @@ def waf(input):
     pattern = re.compile(
         r'(?:\b[a-zA-Z_]\w*[\s\/\\]*\()|'  # Function calls with parentheses
         r'(?:<\s*[a-zA-Z]+(?:\s|>))|'      # HTML opening tags
-        r'(?:<[^>]*\s[^>]*>)',             # HTML tags with attributes
+        r'(?:<[^>]*\s[^>]*>)',            # HTML tags with attributes
         re.I
     )
     return pattern.search(input)

@@ -102,7 +102,7 @@ async function loadUserProfile() {
         const response = await fetch(apiUrl, {
             method: 'GET',
             headers: {
-                'X-Auth-Token': authToken,  
+                'X-Auth-Token': authToken, 
                 'Accept': 'application/json',
                 'Accept-Encoding': 'gzip, deflate, br'
             }

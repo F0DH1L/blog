@@ -169,12 +169,12 @@ Next, I needed to find which region codes would trigger a 503 error response. Le
 ```python
 # Testing script
 regions_to_test = [
-    "US-NYC",  # United States - New York
-    "EU-LON",  # Europe - London  
-    "CN-BEI",  # China - Beijing
-    "RU-MOW",  # Russia - Moscow
-    "IR-TEH",  # Iran - Tehran
-    "KP-PYO",  # North Korea - Pyongyang
+    "US-NYC", # United States - New York
+    "EU-LON", # Europe - London  
+    "CN-BEI", # China - Beijing
+    "RU-MOW", # Russia - Moscow
+    "IR-TEH", # Iran - Tehran
+    "KP-PYO", # North Korea - Pyongyang
 ]
 
 for region in regions_to_test:

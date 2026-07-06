@@ -259,7 +259,7 @@ TL;DR This challenge chains three vulnerabilities to steal the flag:">
 </span></span><span class="line"><span class="cl">    <span class="n">pattern</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span>
 </span></span><span class="line"><span class="cl">        <span class="sa">r</span><span class="s1">&#39;(?:\b[a-zA-Z_]\w*[\s\/</span><span class="se">\\</span><span class="s1">]*\()|&#39;</span>  <span class="c1"># Function calls with parentheses</span>
 </span></span><span class="line"><span class="cl">        <span class="sa">r</span><span class="s1">&#39;(?:&lt;\s*[a-zA-Z]+(?:\s|&gt;))|&#39;</span>      <span class="c1"># HTML opening tags</span>
-</span></span><span class="line"><span class="cl">        <span class="sa">r</span><span class="s1">&#39;(?:&lt;[^&gt;]*\s[^&gt;]*&gt;)&#39;</span><span class="p">,</span>             <span class="c1"># HTML tags with attributes</span>
+</span></span><span class="line"><span class="cl">        <span class="sa">r</span><span class="s1">&#39;(?:&lt;[^&gt;]*\s[^&gt;]*&gt;)&#39;</span><span class="p">,</span>            <span class="c1"># HTML tags with attributes</span>
 </span></span><span class="line"><span class="cl">        <span class="n">re</span><span class="o">.</span><span class="n">I</span>
 </span></span><span class="line"><span class="cl">    <span class="p">)</span>
 </span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="n">pattern</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="nb">input</span><span class="p">)</span></span></span></code></pre></div></div>
@@ -485,7 +485,7 @@ TL;DR This challenge chains three vulnerabilities to steal the flag:">
 </span></span><span class="line"><span class="cl">    <span class="n">pattern</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span>
 </span></span><span class="line"><span class="cl">        <span class="sa">r</span><span class="s1">&#39;(?:\b[a-zA-Z_]\w*[\s\/</span><span class="se">\\</span><span class="s1">]*\()|&#39;</span>  <span class="c1"># Function calls with parentheses</span>
 </span></span><span class="line"><span class="cl">        <span class="sa">r</span><span class="s1">&#39;(?:&lt;\s*[a-zA-Z]+(?:\s|&gt;))|&#39;</span>      <span class="c1"># HTML opening tags</span>
-</span></span><span class="line"><span class="cl">        <span class="sa">r</span><span class="s1">&#39;(?:&lt;[^&gt;]*\s[^&gt;]*&gt;)&#39;</span><span class="p">,</span>             <span class="c1"># HTML tags with attributes</span>
+</span></span><span class="line"><span class="cl">        <span class="sa">r</span><span class="s1">&#39;(?:&lt;[^&gt;]*\s[^&gt;]*&gt;)&#39;</span><span class="p">,</span>            <span class="c1"># HTML tags with attributes</span>
 </span></span><span class="line"><span class="cl">        <span class="n">re</span><span class="o">.</span><span class="n">I</span>
 </span></span><span class="line"><span class="cl">    <span class="p">)</span>
 </span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="n">pattern</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="nb">input</span><span class="p">)</span></span></span></code></pre></div></div>

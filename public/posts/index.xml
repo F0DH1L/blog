@@ -4,7 +4,16 @@
         <link>http://localhost:1313/blog/posts/</link>
         <description>All Posts | My Personal Blog</description>
         <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>benhibafodhil@gmail.com (F0DH1L)</managingEditor>
-            <webMaster>benhibafodhil@gmail.com (F0DH1L)</webMaster><copyright>2025 F0DH1L</copyright><lastBuildDate>Tue, 10 Mar 2026 15:58:49 &#43;0100</lastBuildDate><atom:link href="http://localhost:1313/blog/posts/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>benhibafodhil@gmail.com (F0DH1L)</webMaster><copyright>2025 F0DH1L</copyright><lastBuildDate>Sun, 05 Jul 2026 22:47:59 &#43;0100</lastBuildDate><atom:link href="http://localhost:1313/blog/posts/" rel="self" type="application/rss+xml" /><item>
+    <title>Attacking LLMs Using Indirect Prompt Injection</title>
+    <link>http://localhost:1313/blog/posts/attacking-llms-using-indirect-prompt-injection/</link>
+    <pubDate>Sun, 05 Jul 2026 22:47:59 &#43;0100</pubDate>
+    <author>benhibafodhil@gmail.com (F0DH1L)</author>
+    <guid>http://localhost:1313/blog/posts/attacking-llms-using-indirect-prompt-injection/</guid>
+    <description><![CDATA[<p>I recently started learning more about LLM security, and one of the first techniques you come across is <strong>prompt injection</strong>, where a user crafts a malicious input to override the model&rsquo;s instructions. Everyone knows about this one.</p>
+<p>But there&rsquo;s another technique called <strong>indirect prompt injection</strong>. It&rsquo;s not new, it was first discovered and published in 2023, but not a lot of people know about it. The first paper to define and name this attack was <em>&ldquo;Not what you&rsquo;ve signed up for&rdquo;</em> by Greshake et al., published at AISec @ CCS 2023. So I decided to research it, read the original paper, and build a small project to test it against real LLMs.</p>]]></description>
+</item>
+<item>
     <title>My CRTP Experience: Preparation, Lab, and Exam Review</title>
     <link>http://localhost:1313/blog/posts/crtp_review/</link>
     <pubDate>Tue, 10 Mar 2026 15:58:49 &#43;0100</pubDate>
