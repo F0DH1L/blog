@@ -5,7 +5,7 @@
         <description>Ctf - Tag - My Personal Blog</description>
         <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>benhibafodhil@gmail.com (F0DH1L)</managingEditor>
             <webMaster>benhibafodhil@gmail.com (F0DH1L)</webMaster><copyright>2025 F0DH1L</copyright><lastBuildDate>Tue, 01 Dec 2026 00:00:00 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/blog/tags/ctf/" rel="self" type="application/rss+xml" /><item>
-    <title>HackTheBot - Chaining Recursive CSS Injection &amp; Client-Side CSRF</title>
+    <title>HackTheBot: Chaining Recursive CSS Injection &amp; Client-Side CSRF</title>
     <link>http://localhost:1313/blog/posts/nahamsec_ctf_hackthebot_challenge/</link>
     <pubDate>Tue, 01 Dec 2026 00:00:00 &#43;0000</pubDate>
     <author>benhibafodhil@gmail.com (F0DH1L)</author>
@@ -15,7 +15,7 @@
 <p>This writeup walks through the intended solution: chaining a <strong>recursive CSS <code>@import</code> injection</strong> to leak the bot&rsquo;s 24-character CSRF token in a single visit with a <strong>client-side CSRF</strong> via an auto-submitting <code>&lt;form&gt;</code> on the report page to trigger <code>/set_flag</code>.</p>]]></description>
 </item>
 <item>
-    <title>Snyk CTF SecureBank - Chaining Cache Deception &amp; CSPT for Account Takeover</title>
+    <title>Snyk CTF SecureBank: Chaining Cache Deception &amp; CSPT for Account Takeover</title>
     <link>http://localhost:1313/blog/posts/snyk_ctf_secure_bank/</link>
     <pubDate>Tue, 17 Feb 2026 20:56:39 &#43;0100</pubDate>
     <author>benhibafodhil@gmail.com (F0DH1L)</author>

@@ -20,6 +20,7 @@ This writeup walks through the intended solution: chaining a **recursive CSS `@i
 
 ![Challenge on the platform](/blog/images/nahamsec_ctf_hackthebot_challenge/image.png)
 
+
 ---
 
 ## Exploring the Application
