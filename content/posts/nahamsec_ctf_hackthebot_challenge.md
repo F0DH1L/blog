@@ -11,9 +11,14 @@ I created **HackTheBot** as a Hard web challenge for NahamCon / HackingHub. The 
 
 This writeup walks through the intended solution: chaining a **recursive CSS `@import` injection** to leak the bot's 24-character CSRF token in a single visit with a **client-side CSRF** via an auto-submitting `<form>` on the report page to trigger `/set_flag`.
 
-**Category:** Web  
-**Difficulty:** Hard  
-**Author:** F0DH1L  
+
+
+> **Want to try it yourself?**  
+> Play it on HackingHub: [app.hackinghub.io/hubs/a9093ef1-3a19-42cb-9bee-795dffe53065](https://app.hackinghub.io/hubs/a9093ef1-3a19-42cb-9bee-795dffe53065)  
+> Or run it locally: [github.com/F0DH1L/nahamcon-ctf_web_hackthebot_F0DH1L](https://https://github.com/F0DH1L/nahamcon-ctf_web_hackthebot_F0DH1L)
+
+
+![Challenge on the platform](/blog/images/nahamsec_ctf_hackthebot_challenge/image.png)
 
 ---
 
