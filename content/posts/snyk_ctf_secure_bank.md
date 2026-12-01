@@ -1,7 +1,7 @@
 +++
 date = '2026-02-17T20:56:39+01:00'
 draft = false
-title = 'Snyk CTF SecureBank - Chaining Cache Deception & CSPT for Account Takeover'
+title = 'Snyk CTF SecureBank: Chaining Cache Deception & CSPT for Account Takeover'
 tags = ['ctf', 'web security', 'my_challenges']
 +++
 

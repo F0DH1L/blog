@@ -4,14 +4,24 @@
         <link>http://localhost:1313/blog/posts/</link>
         <description>All Posts | My Personal Blog</description>
         <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>benhibafodhil@gmail.com (F0DH1L)</managingEditor>
-            <webMaster>benhibafodhil@gmail.com (F0DH1L)</webMaster><copyright>2025 F0DH1L</copyright><lastBuildDate>Sun, 05 Jul 2026 22:47:59 &#43;0100</lastBuildDate><atom:link href="http://localhost:1313/blog/posts/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>benhibafodhil@gmail.com (F0DH1L)</webMaster><copyright>2025 F0DH1L</copyright><lastBuildDate>Tue, 01 Dec 2026 00:00:00 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/blog/posts/" rel="self" type="application/rss+xml" /><item>
+    <title>HackTheBot - Chaining Recursive CSS Injection &amp; Client-Side CSRF</title>
+    <link>http://localhost:1313/blog/posts/nahamsec_ctf_hackthebot_challenge/</link>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 &#43;0000</pubDate>
+    <author>benhibafodhil@gmail.com (F0DH1L)</author>
+    <guid>http://localhost:1313/blog/posts/nahamsec_ctf_hackthebot_challenge/</guid>
+    <description><![CDATA[<h2 id="introduction">Introduction</h2>
+<p>I created <strong>HackTheBot</strong> as a Hard web challenge for NahamCon / HackingHub. The application is a vulnerability disclosure dashboard with a strict Content Security Policy (<code>connect-src 'none'</code>, <code>frame-src 'none'</code>, <code>font-src 'none'</code>) and an automated bot whose session rotates every 10 visits with a 5-second timeout.</p>
+<p>This writeup walks through the intended solution: chaining a <strong>recursive CSS <code>@import</code> injection</strong> to leak the bot&rsquo;s 24-character CSRF token in a single visit with a <strong>client-side CSRF</strong> via an auto-submitting <code>&lt;form&gt;</code> on the report page to trigger <code>/set_flag</code>.</p>]]></description>
+</item>
+<item>
     <title>Attacking LLMs Using Indirect Prompt Injection</title>
     <link>http://localhost:1313/blog/posts/attacking-llms-using-indirect-prompt-injection/</link>
     <pubDate>Sun, 05 Jul 2026 22:47:59 &#43;0100</pubDate>
     <author>benhibafodhil@gmail.com (F0DH1L)</author>
     <guid>http://localhost:1313/blog/posts/attacking-llms-using-indirect-prompt-injection/</guid>
     <description><![CDATA[<p>I recently started learning more about LLM security, and one of the first techniques you come across is <strong>prompt injection</strong>, where a user crafts a malicious input to override the model&rsquo;s instructions. Everyone knows about this one.</p>
-<p>But there&rsquo;s another technique called <strong>indirect prompt injection</strong>. It&rsquo;s not new, it was first discovered and published in 2023, but not a lot of people know about it. The first paper to define and name this attack was <em>&ldquo;Not what you&rsquo;ve signed up for&rdquo;</em> by Greshake et al., published at AISec @ CCS 2023. So I decided to research it, read the original paper, and build a small project to test it against real LLMs.</p>]]></description>
+<p>But there&rsquo;s another technique called <strong>indirect prompt injection</strong>. It&rsquo;s not new, it was first discovered and published in 2023, but not a lot of people know about it. The first paper to define and name this attack was <em>&ldquo;Not what you&rsquo;ve signed up for&rdquo;</em> by Greshake et al., published at AISec @ CCS 2023. So I decided to research it, read the original paper, and build a small project to test these attacks.</p>]]></description>
 </item>
 <item>
     <title>My CRTP Experience: Preparation, Lab, and Exam Review</title>
@@ -151,17 +161,6 @@ lets get that
 <p></p>
 <h2 id="overview">Overview</h2>
 <p><strong>Artificial</strong> is an Easy Linux machine from HackTheBox that demonstrates the dangers of accepting user uploaded machine learning models. The path to root involves exploiting a TensorFlow remote code execution vulnerability, database credential extraction, and abusing a backup service to read the root flag.</p>]]></description>
-</item>
-<item>
-    <title>My First H1 Bounty: From Open Redirect to Profile Manipulation</title>
-    <link>http://localhost:1313/blog/posts/first-h1-bounty/</link>
-    <pubDate>Thu, 24 Jul 2025 10:11:07 &#43;0100</pubDate>
-    <author>benhibafodhil@gmail.com (F0DH1L)</author>
-    <guid>http://localhost:1313/blog/posts/first-h1-bounty/</guid>
-    <description><![CDATA[<h1 id="from-open-redirect-to-dom-xss-to-profile-manipulation">From Open Redirect to DOM XSS to Profile Manipulation</h1>
-<h2 id="my-journey-to-hackerone">My Journey to HackerOne</h2>
-<p>After 2.5 years of playing CTFs, I decided to start doing bug bounty to test my skills and try to make some money. My first month on Bugcrowd was mixed - I got some N/A reports, a few informational findings, and some valid P4/P3 vulnerabilities.</p>
-<p>Bugcrowd isn&rsquo;t a bad platform, but I had found some critical vulnerabilities there and submitted them. The problem was that they didn&rsquo;t respond to my reports for more than 2 weeks, which made me lose motivation to keep hunting on the same platform. So I decided to switch to HackerOne to get my motivation back.</p>]]></description>
 </item>
 </channel>
 </rss>
